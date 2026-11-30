@@ -66,7 +66,7 @@
     "get-title-at-url": "^3.0.0",
     "is-an-image-url": "^2.0.0",
     "replace-string-at-position": "^2.0.0",
-    "tldts": "^7.5.4"
+    "tldts": "^7.5.5"
   },
   "devDependencies": {
     "@arethetypeswrong/cli": "^0.18.5",
