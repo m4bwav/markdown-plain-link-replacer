@@ -373,7 +373,7 @@ https://travis-ci.org/m4bwav/markdown-plain-link-replacer
 - Then the golden capture from the PUBLISHED version in a scratch project (scripts/golden-capture-npm.template.cjs).
 
 $ node scripts/check-readme-images.mjs README.md
-7 image(s) in D:/m4bwa/Claude/Projects/Ai/markdown-plain-link-replacer/README.md, checked for npm
+7 image(s) in README.md, checked for npm
 FIX  [npm package] https://nodei.co/npm/markdown-plain-link-replacer.png?downloads=true&downloadRank=true&stars=true
        - dead service (nodei.co (unmaintained)): replace with shields.io npm version and downloads badges
 FIX  [Build Status] https://img.shields.io/travis/m4bwav/markdown-plain-link-replacer/master.svg

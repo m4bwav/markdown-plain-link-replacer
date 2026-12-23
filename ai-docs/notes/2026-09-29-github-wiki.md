@@ -31,7 +31,7 @@ Pages: Home, Getting started, API reference, How links are replaced, Commands, E
 
 ## Where the pages are
 
-`D:\m4bwa\Claude\Projects\Ai\markdown-plain-link-replacer.wiki` (a sibling of this clone, outside this repository), branch `master`, remote `origin` = `https://github.com/m4bwav/markdown-plain-link-replacer.wiki.git`. Files: `Home.md`, `Getting-Started.md`, `API-Reference.md`, `How-Links-Are-Replaced.md`, `Commands.md`, `Edge-Cases-and-Errors.md`, `Recipes.md`, `Versions-and-Upgrading.md`, `FAQ.md`, `Development.md`, `_Sidebar.md`, `_Footer.md`. Plain markdown links between pages (`[Recipes](Recipes)`), no wikilinks, LF line endings.
+`..\markdown-plain-link-replacer.wiki` (a sibling of this clone, outside this repository), branch `master`, remote `origin` = `https://github.com/m4bwav/markdown-plain-link-replacer.wiki.git`. Files: `Home.md`, `Getting-Started.md`, `API-Reference.md`, `How-Links-Are-Replaced.md`, `Commands.md`, `Edge-Cases-and-Errors.md`, `Recipes.md`, `Versions-and-Upgrading.md`, `FAQ.md`, `Development.md`, `_Sidebar.md`, `_Footer.md`. Plain markdown links between pages (`[Recipes](Recipes)`), no wikilinks, LF line endings.
 
 ## How it was published
 
@@ -39,7 +39,7 @@ The wiki repository held the page Mark saved (commit `034e7a9`, "Initial Home pa
 
 ## Updating the wiki later
 
-1. `git -C D:\m4bwa\Claude\Projects\Ai\markdown-plain-link-replacer.wiki pull --ff-only`, then edit the pages.
+1. `git -C ..\markdown-plain-link-replacer.wiki pull --ff-only`, then edit the pages.
 2. Re-verify in a scratch folder outside the repository:
    - `npm init -y`, then `npm install markdown-plain-link-replacer@<new> undici@7 typescript@6 @types/node@24`, and copy in `2026-09-29-wiki-verify.mjs` with `VERSION` changed. It changes to its own folder; openssl must be on PATH (Git for Windows has one).
    - In more scratch folders: `markdown-plain-link-replacer@1.1.16`, and the npm packages `deno` and `bun`.
