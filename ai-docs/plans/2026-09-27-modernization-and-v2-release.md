@@ -139,7 +139,7 @@ differential of the published 1.1.16 (network stubbed) against 2.x on 13 000 gen
 ## Phases
 
 ### Phase 0: survey and baseline (2026-09-27, no package code changed)
-- [x] Cloned to D:\m4bwa\Claude\Projects\Ai\markdown-plain-link-replacer; survey in `ai-docs/notes/2026-09-27-phase-0-survey-baseline-and-capture.md`
+- [x] Cloned; survey in `ai-docs/notes/2026-09-27-phase-0-survey-baseline-and-capture.md`
 - [x] Old build and tests run as they are: xo crashes, ava 17 pass 2 fail (live pages)
 - [x] Golden capture from the published 1.1.16 committed under `test/golden/` with its script and fixture server (commit 87e88c6; the golden JSON, the capture script, the fixture server and the codec stay as they are from here on)
 - [x] everlast registered (mode repo, sync push); AGENTS.md, CLAUDE.md (the AGENTS.md import line), Copilot pointer
